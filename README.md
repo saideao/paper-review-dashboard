@@ -1,5 +1,7 @@
 # 论文修改看板（paper-review-dashboard）：论文审稿，出一份能勾选的修改清单
 
+> **这个 skill 已搬到 [saideao-resources](https://github.com/saideao/saideao-resources/tree/main/skills/paper-review-dashboard)，以后只在那边更新。** 这里的版本还能用，但不再维护。
+
 给它一篇论文（PDF、Word 或 LaTeX 源码），它会当一个不友好的审稿人，分六遍查：
 
 1. 声明和证据对不对得上；
